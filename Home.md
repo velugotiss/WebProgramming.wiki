@@ -53,3 +53,5 @@ The updated changes can be seen in the master branch source folder as shown belo
 
 10.Syncing both local repositories with the source and documentation folders with the remote repository
 
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP1/Documentation/3.png)
+
