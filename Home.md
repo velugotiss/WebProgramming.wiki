@@ -8,7 +8,7 @@ In this ICP ,we are going to learn about the tools GitHub desktop and WebStorm I
 
 ![](https://github.com/velugotiss/WebProgramming/blob/master/ICP1/Documentation/2.png)
 
-3.Taking screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to the remote repository *added repository creation screenshot to the documentation folder and pushed the changes from local repository to remote repository.
+3.Taking screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to the remote repository.
 
 ![](https://github.com/velugotiss/WebProgramming/blob/master/ICP1/Documentation/3.png)
 
