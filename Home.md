@@ -1,10 +1,10 @@
 In this ICP ,we are going to learn about the tools GitHub desktop and WebStorm IDE.Installation of WebStorm, GitHub and discussion about GitHub.
 
-1.Showing that you have WebStorm installed on your machine I have downloaded both github desktop and webstorm.
+1.Showing that  WebStorm installed on my machine I have downloaded both github desktop and webstorm.
 
 ![](https://github.com/velugotiss/WebProgramming/blob/master/ICP1/Documentation/Screenshot-1.png)
 
-2.Creating a repository in remote GitHub. Clone it to the local machine. created a repository in remote github and clones it to local machine.
+2.Creating a repository in remote GitHub. Clone it to the local machine, created a repository in remote github and clones it to local machine.
 
 ![](https://github.com/velugotiss/WebProgramming/blob/master/ICP1/Documentation/2.png)
 
