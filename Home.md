@@ -44,7 +44,7 @@ The updated changes can be seen in the master branch source folder as shown belo
 
 ![](https://github.com/velugotiss/WebProgramming/blob/master/ICP1/Documentation/8b.png)
 
-9.Issues are used to to raise a issue and clarity the doubts by taking help external source.
+9.Issues are used to raise a issue and clarify the doubts by taking help of external sources.
 
 
 ![](https://github.com/velugotiss/WebProgramming/blob/master/ICP1/Documentation/9a.png)
