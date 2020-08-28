@@ -12,7 +12,7 @@ In this ICP ,we are going to learn about the tools GitHub desktop and WebStorm I
 
 ![](https://github.com/velugotiss/WebProgramming/blob/master/ICP1/Documentation/3.png)
 
-4.Creating an HTML document named "index.html" and place it in the source folder have created a html document and placed it in source folder.
+4.Created an HTML document named "index.html" and placed it in the source folder.
 
 ![](https://github.com/velugotiss/WebProgramming/blob/master/ICP1/Documentation/4.png)
 
