@@ -38,4 +38,8 @@ CSS Task:
 * Each color grid is 70 × 70
 * The cube is center-aligned
 
-![](https://github.com/velugotiss/WebProgramming/blob/master/ICP2/Documentation/12.png)
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP2/Documentation/13.png)
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP2/Documentation/14.png)
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP2/Documentation/15.png)
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP2/Documentation/16.png)
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP2/Documentation/17.png)
