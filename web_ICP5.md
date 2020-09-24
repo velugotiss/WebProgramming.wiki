@@ -15,6 +15,7 @@
 In this ICP i have combined both the tasks into a single application . Here, first i have created an angular project app-todos and then in side it have created an component name todos. Here i created a separate timer on which we can have timer by entering the date. we have used the HTML and CSS for the front end and typescript to determine the behavior of the app.
 
 Here are the codes for the todo list and countdown timers.
+https://github.com/velugotiss/WebProgramming/blob/master/ICP5/Documentation/1.png
 
 
 
