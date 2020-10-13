@@ -2,7 +2,7 @@
 
 **Name** : Sai Srinivas Reddy Velugoti
 
-**Class ID **: 28
+**Class ID**: 28
 
 **overview of ICP7** : We briefly look into MongoDB, Express.js, NodeJS, and MEAN stack
 
