@@ -1,4 +1,4 @@
-**Wiki page for Web-ICP5**
+**Wiki page for Mobile_ICP1**
 
 **Name** : Sai Srinivas Reddy Velugoti
 
