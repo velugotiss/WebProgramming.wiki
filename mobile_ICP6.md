@@ -1,6 +1,6 @@
 **Wiki page for Mobile_ICP6**
 
-**Name **: Sai Srinivas Reddy Velugoti
+**Name**: Sai Srinivas Reddy Velugoti
 
 **Class ID**: 28
 
