@@ -30,6 +30,16 @@ I think you have a fever. Please take this medicine
 
 ![](https://github.com/velugotiss/WebProgramming/blob/master/ICP13/Documentation/1.png)
 
-![](https://github.com/velugotiss/WebProgramming/blob/master/ICP13/Documentation/1.png)
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP13/Documentation/2.png)
 
-![](https://github.com/velugotiss/WebProgramming/blob/master/ICP13/Documentation/1.png)
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP13/Documentation/3.png)
+
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP13/Documentation/4.png)
+
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP13/Documentation/5.png)
+
+**The Output is as Follows:**
+
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP13/Documentation/6.png)
+
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP13/Documentation/7.png)
