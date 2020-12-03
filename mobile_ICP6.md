@@ -1,4 +1,4 @@
-**Wiki page for Mobile_ICP4**
+**Wiki page for Mobile_ICP6**
 
 **Name **: Sai Srinivas Reddy Velugoti
 
@@ -27,6 +27,8 @@ What medicines should I take?
 I think you have a fever. Please take this medicine
 
 **The code for the various java file are as follows:**
+
+![](https://github.com/velugotiss/WebProgramming/blob/master/ICP13/Documentation/1.png)
 
 ![](https://github.com/velugotiss/WebProgramming/blob/master/ICP13/Documentation/1.png)
 
